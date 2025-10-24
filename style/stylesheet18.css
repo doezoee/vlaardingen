@@ -1,0 +1,99 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+  color: white;
+  background-image: url('../img/luchtfoto2.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.koptekst {
+  font-size: 2em;
+  margin: 0;
+}
+
+#middengedeelte {
+  display: flex;
+  padding: 20px;
+  width: 100%;
+}
+
+.links {
+  width: 16.66%;
+  background-color: red;
+  padding: 20px;
+  color: yellow;
+}
+
+.rechts {
+  width: 75%;
+  background-color: blue;
+  padding: 20px;
+  text-align: center;
+  color: yellow;
+  display: flex;
+  justify-content: center;
+}
+
+h2 {
+  font-size: 1.5em;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+ul li {
+  margin: 10px 0;
+}
+
+#koe {
+    text-align: left;
+    width: 500px;
+    height: 500px;
+}
+
+p {
+    font-size: x-large;
+    
+}
+
+footer {
+  background-color: white;
+  color: black;
+  text-align: center;
+  padding: 10px 0;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .links, .rechts {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  footer {
+    position: static;
+  }
+}
+
+#voet {
+    font-size: small;
+}
+
+
+
